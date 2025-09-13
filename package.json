@@ -1,0 +1,13 @@
+{
+  "name": "manscode-bot",
+  "version": "1.0.0",
+  "description": "MansCode WhatsApp bot - simple code activation flow (packaged)",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.20.0"
+  }
+}
